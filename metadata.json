@@ -1,0 +1,6 @@
+{
+  "name": "SyncAudio",
+  "description": "Multi-device audio synchronization app using Bluetooth LE Audio/Auracast diagnostics, Classic A2DP routing, and Wi-Fi timestamped streaming for up to 10 receivers.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
